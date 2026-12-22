@@ -19,7 +19,7 @@ jobs:
       - name: Log in to Docker Hub
        uses: docker/login-action@v3 
         with: 
-          username: ${{ secrets.DOCKERHUB_USERNAME }} 
+          username: sridhar1313
           password: ${{ secrets.DOCKERHUB_TOKEN }} 
   
       - name: Build and push image 
@@ -28,4 +28,4 @@ jobs:
           context: . 
           file: ./Dockerfile 
           push: true 
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/student-management:latest
+          tags: sridhar1313/student-management:latest
